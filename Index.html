@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Research Archive – Lemery Colleges</title>
+    <link rel="stylesheet" href="Index.css">
+</head>
+<body>
+
+<header>
+    <div class="headerContent">
+        <img class="left-logo" src="HS.png" alt="High School Logo">
+        <h1>Lemery Colleges High School Department Research Archive</h1>
+        <div id="burgerMenuBtn" title="Toggle Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <input type="text" id="keywordInput" placeholder="Enter keywords..." autocomplete="off">
+
+        <div class="custom-select-container" id="yearSelect">
+            <div class="select-trigger" id="yearTrigger">All Years</div>
+            <div class="select-options-container">
+                <div class="select-option" data-value="All">All Years</div>
+                <div class="select-option" data-value="2020">2020</div>
+                <div class="select-option" data-value="2021">2021</div>
+                <div class="select-option" data-value="2022">2022</div>
+                <div class="select-option" data-value="2023">2023</div>
+                <div class="select-option" data-value="2024">2024</div>
+                <div class="select-option" data-value="2025">2025</div>
+            </div>
+        </div>
+
+        <button onclick="searchResearch()">Search</button>
+    </div>
+</main>
+
+<div id="slidePanel">
+    <button class="nav-btn" onclick="window.location.href='Researches.html'">See Research Studies</button>
+    <button class="nav-btn admin-btn" onclick="window.location.href='AdminLogin.html'">Admin Login</button>
+    
+    <div class="panelContent">
+        <div class="section">
+            <h4>Information</h4>
+            <h3>Lemery Colleges</h3>
+            <p>Brgy. Bagong Sikat, Lemery, Batangas</p>
+        </div>
+        
+        <div class="section">
+            <h4>Email</h4>
+            <p>General: info@lemerycolleges.edu.ph</p>
+            <p>Admissions: lemerycolleges21@gmail.com</p>
+        </div>
+        
+        <div class="section">
+            <h4>Phone</h4>
+            <p>Main Office: (043)-740-1179</p>
+            <p>Admissions: (043)-740-2200</p>
+        </div>
+        
+        <div class="section">
+            <h4>To Upload Your Study</h4>
+            <p>Facebook: Noah Aiden M. Reyes</p>
+            <p>Contact: 0991 584 8649</p>
+            <p>Email: noahaiden55@gmail.com</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <h3>Lemery Colleges</h3>
+    <p>© 2025 Lemery Colleges. All rights reserved.</p>
+    <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Archive</a>
+        <a href="#">Legal</a>
+    </div>
+</footer>
+
+<script src="Index.js"></script>
+</body>
+</html>

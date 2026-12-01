@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login – Lemery Colleges</title>
+    <link rel="stylesheet" href="AdminLogin.css">
+</head>
+<body>
+
+<header>
+    <div class="headerContent">
+        <img class="left-logo" src="HS.png" alt="High School Logo">
+        <h1>Lemery Colleges High School Department Research Archive</h1>
+        <button class="back-btn" onclick="window.location.href='index.html'">Back to Home</button>
+    </div>
+</header>
+
+<main>
+    <div class="container" id="loginContainer">
+        <h2>Admin Portal Login</h2>
+        <p class="subtitle">Please enter your administrative credentials.</p>
+        
+        <form id="loginForm" onsubmit="handleLogin(event)">
+            <div class="input-group">
+                <input type="text" id="usernameInput" placeholder="Username" autocomplete="off" required>
+            </div>
+            
+            <div class="input-group">
+                <input type="password" id="passwordInput" placeholder="Password" required>
+            </div>
+
+            <p id="errorMessage" class="error-message">Invalid username or password.</p>
+
+            <button type="submit" class="submit-btn">Login</button>
+        </form>
+    </div>
+
+    <div class="container dashboard-container" id="dashboardContainer" style="display: none;">
+        <h2>Admin Dashboard</h2>
+        <p class="subtitle">Upload a new research study to the archive.</p>
+        
+        <form id="uploadForm" onsubmit="handleUploadResearch(event)">
+            <div class="input-group">
+                <input type="text" id="researchTitle" placeholder="Research Title & Authors" autocomplete="off" required>
+            </div>
+
+            <div class="input-group">
+                <select id="researchYear" required>
+                    <option value="" disabled selected>Select Academic Year</option>
+                    <option value="2020">2020</option>
+                    <option value="2021">2021</option>
+                    <option value="2022">2022</option>
+                    <option value="2023">2023</option>
+                    <option value="2024">2024</option>
+                    <option value="2025">2025</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <input type="url" id="researchLink" placeholder="Google Drive / Docs Link (https://...)" autocomplete="off" required>
+            </div>
+
+            <div class="input-group">
+                <textarea id="researchDesc" rows="4" placeholder="Research Abstract / Description..." required></textarea>
+            </div>
+
+            <p id="uploadSuccess" class="success-message">Research successfully added to archive!</p>
+
+            <button type="submit" class="submit-btn">Publish Research</button>
+        </form>
+
+        <div class="dashboard-actions" style="margin-top: 15px;">
+            <button type="button" class="dashboard-btn secondary-btn" onclick="goToArchiveWithData()">View Research Archive</button>
+            <button type="button" class="dashboard-btn logout-btn" onclick="handleLogout()">Log Out</button>
+        </div>
+
+        <div class="uploaded-list-section" id="uploadedListSection" style="display: none;">
+            <h3>Recently Uploaded Studies</h3>
+            <div id="adminUploadedList"></div>
+        </div>
+    </div>
+</main>
+
+<footer>
+    <h3>Lemery Colleges</h3>
+    <p>© 2025 Lemery Colleges. All rights reserved.</p>
+    <div class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms</a>
+        <a href="#">Archive</a>
+        <a href="#">Legal</a>
+    </div>
+</footer>
+
+<script src="AdminLogin.js"></script>
+</body>
+</html>
